@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portinha · Sushi Bar &amp; Omakasê no Leblon</title>
+  <meta name="description" content="Portinha Sushi Bar &amp; Omakasê pelo chef Maciel Paiva (@macielchef). Balcão intimista com 12 lugares na Rua Juquiá, 61, Leblon. Omakasê com reserva antecipada e balcão livre de terça a sábado, das 12h às 17h.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <meta property="og:title" content="Portinha · Sushi Bar &amp; Omakasê no Leblon">
+  <meta property="og:description" content="Omakasê pelo @macielchef. 12 lugares no balcão com reserva antecipada e balcão livre de terça a sábado, 12h às 17h. Rua Juquiá, 61 — Leblon.">
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:image" content="img/hero.webp">
+  <meta name="theme-color" content="#090807">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23e5432a'/%3E%3Cpath d='M20 46V30a12 12 0 0 1 24 0v16' fill='none' stroke='%23f3ede3' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Shippori+Mincho:wght@500;600&family=Hanken+Grotesk:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Portinha Sushi Bar & Omakasê",
+    "servesCuisine": "Japanese",
+    "description": "Sushi bar intimista de 12 lugares no balcão no Leblon, comandado pelo Chef Maciel Paiva (@macielchef).",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Juquiá, 61",
+      "addressLocality": "Rio de Janeiro",
+      "addressRegion": "RJ",
+      "addressCountry": "BR"
+    },
+    "telephone": "+55 21 99965-6524",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "12:00",
+        "closes": "17:00"
+      }
+    ],
+    "acceptsReservations": "https://portinhaomakase.manus.space",
+    "sameAs": ["https://www.instagram.com/macielchef/"]
+  }
+  </script>
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <div class="topo__barra">
+    <a class="marca" href="#inicio" aria-label="Portinha, voltar ao início">
+      <span class="marca__arco" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M5 20V12a7 7 0 0 1 14 0v8"/>
+        </svg>
+      </span>
+      <span class="marca__texto">
+        <span class="marca__nome">Portinha</span>
+        <span class="marca__sub">Sushi Bar · Omakasê</span>
+      </span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#omakase">Omakasê</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#chef">O Chef</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#visite">Endereço</a>
+    </nav>
+    <a class="botao botao--shu botao--pequeno topo__cta" href="#reservas">Reservar <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+    <button type="button" class="topo__abrir" id="abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__quadro">
+      <picture class="hero__foto">
+        <img src="img/hero.webp" srcset="img/hero-800.webp 800w, img/hero.webp 1600w" sizes="100vw" width="1600" height="1066" fetchpriority="high" alt="Balcão de sushi bar em ambiente intimista e escuro, com peças artesanais em destaque">
+      </picture>
+      <div class="hero__veu" aria-hidden="true"></div>
+
+      <p class="hero__vertical surge" aria-hidden="true"><span>Leblon</span><i></i><span>12 lugares</span><i></i><span>@macielchef</span></p>
+
+      <aside class="hero__card-portinha surge" aria-label="Destaque do balcão">
+        <div class="hero__card-midia">
+          <img src="img/portinha/nigiri-flor-sal.jpg" width="305" height="411" alt="Nigiri de atum finalizado com flor de sal servido no Portinha">
+        </div>
+        <div class="hero__card-info">
+          <span class="mono">Hoje no balcão</span>
+          <strong>Omakasê &amp; Balcão livre</strong>
+          <span>12 lugares · Rua Juquiá, 61</span>
+        </div>
+      </aside>
+
+      <div class="hero__conteudo">
+        <div class="hero__tags surge">
+          <span class="tag tag--viva" id="hero-status"><i></i>Ter a sáb · 12h às 17h</span>
+          <span class="tag">Rua Juquiá, 61 · Leblon</span>
+        </div>
+        <h1 class="hero__titulo surge">
+          <span class="hero__linha">Doze lugares,</span>
+          <span class="hero__linha hero__linha--serif">um balcão vivo.</span>
+        </h1>
+        <div class="hero__base surge">
+          <p class="hero__lead">Omakasê conduzido pelo chef Maciel Paiva (<a href="https://www.instagram.com/macielchef/" target="_blank" rel="noopener noreferrer">@macielchef</a>). Doze lugares no balcão com reserva antecipada e balcão livre de terça a sábado, das 12h às 17h.</p>
+          <div class="hero__acoes">
+            <a class="botao botao--shu" href="#reservas">Reservar lugar no balcão <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <a class="botao botao--vidro" href="https://portinhaomakase.manus.space" target="_blank" rel="noopener noreferrer">Portal oficial de reservas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAIXA ============ -->
+  <div class="faixa" aria-hidden="true">
+    <div class="faixa__trilho">
+      <span>Omakasê</span><span class="faixa__serif">12 lugares no balcão</span><span>Handroll Ebi Furai</span><span class="faixa__serif">balcão livre ter–sáb</span><span>Nigiri &amp; Sashimi</span><span class="faixa__serif">Leblon · Rio</span>
+      <span>Omakasê</span><span class="faixa__serif">12 lugares no balcão</span><span>Handroll Ebi Furai</span><span class="faixa__serif">balcão livre ter–sáb</span><span>Nigiri &amp; Sashimi</span><span class="faixa__serif">Leblon · Rio</span>
+    </div>
+  </div>
+
+  <!-- ============ CARDÁPIO ============ -->
+  <section class="secao" id="cardapio">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">01 — Cardápio</p>
+      <div class="cabeca cabeca--lado">
+        <div>
+          <span class="tag"><i></i>Balcão livre &amp; Destaques</span>
+          <h2 class="titulo-l">O que sai da <em>tábua</em></h2>
+        </div>
+        <p class="cabeca__texto">Uma seleção autoral inspirada nos cortes do dia e nas receitas que marcam o balcão do Portinha. Valores atualizados diariamente diretamente na casa.</p>
+      </div>
+
+      <div class="cardapio">
+        <div class="cardapio__coluna-foto">
+          <figure class="cardapio__foto revela">
+            <img src="img/nigiri-800.webp" srcset="img/nigiri-800.webp 800w, img/nigiri.webp 1600w" sizes="(max-width: 980px) 92vw, 40vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Seleção de nigiris artesanais servidos em prato escuro">
+            <figcaption><span class="mono">Cortes do dia</span><b>Peixe fresco, arroz na temperatura certa e finalização precisa.</b></figcaption>
+          </figure>
+          <div class="cardapio__minis revela">
+            <button type="button" class="mini-foto" data-lightbox="img/portinha/handroll-ebi-furai.png" data-caption="Handroll Ebi Furai · alga crocante e camarão empanado na hora">
+              <img src="img/portinha/handroll-ebi-furai.png" width="303" height="365" loading="lazy" decoding="async" alt="Handroll Ebi Furai servido na mão no Portinha">
+              <span>Handroll Ebi Furai</span>
+            </button>
+            <button type="button" class="mini-foto" data-lightbox="img/portinha/gyoza-casa.jpg" data-caption="Gyoza da casa selado com molho especial e cebolinha">
+              <img src="img/portinha/gyoza-casa.jpg" width="313" height="367" loading="lazy" decoding="async" alt="Gyoza da casa com molho cremoso e cebolinha no Portinha">
+              <span>Gyoza da casa</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="cardapio__lado revela">
+          <div class="abas" role="tablist" aria-label="Categorias do cardápio">
+            <button type="button" class="aba" role="tab" id="aba-dest" aria-controls="painel-dest" aria-selected="true">Destaques</button>
+            <button type="button" class="aba" role="tab" id="aba-nigi" aria-controls="painel-nigi" aria-selected="false" tabindex="-1">Nigiri &amp; Sashimi</button>
+            <button type="button" class="aba" role="tab" id="aba-hand" aria-controls="painel-hand" aria-selected="false" tabindex="-1">Handrolls &amp; Maki</button>
+            <button type="button" class="aba" role="tab" id="aba-quen" aria-controls="painel-quen" aria-selected="false" tabindex="-1">Quentes &amp; Bar</button>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-dest" aria-labelledby="aba-dest">
+            <h3 class="painel__titulo">Destaques</h3>
+            <ul class="pratos">
+              <li><div><b>Handroll Ebi Furai</b><span>Camarão empanado crocante, arroz morno e alga nori tostada na hora</span></div><em>Sob consulta</em></li>
+              <li><div><b>Nigiri de atum com flor de sal</b><span>Corte fresco de atum finalizado com azeite sutil e flor de sal</span></div><em>Sob consulta</em></li>
+              <li><div><b>Vieira no espetinho</b><span>Vieiras grelhadas no ponto com toque cítrico e ervas finas</span></div><em>Sob consulta</em></li>
+              <li><div><b>Combinado do balcão</b><span>Seleção do chef entre sashimis, nigiris nobres e finalizações no maçarico</span></div><em>Sob consulta</em></li>
+              <li><div><b>Gyoza da casa</b><span>Selado na chapa, finalizado com molho picante cremoso e cebolinha</span></div><em>Sob consulta</em></li>
+            </ul>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-nigi" aria-labelledby="aba-nigi" hidden>
+            <h3 class="painel__titulo">Nigiri &amp; Sashimi</h3>
+            <ul class="pratos">
+              <li><div><b>Sashimi de atum e salmão</b><span>Cortes espessos da estação acompanhados de wasabi e gengibre</span></div><em>Sob consulta</em></li>
+              <li><div><b>Peixe branco com pimenta verde</b><span>Lâmina fresca de peixe branco com toque picante e cítrico</span></div><em>Sob consulta</em></li>
+              <li><div><b>Nigiri de vieira com ovas</b><span>Textura delicada contrastada com tobiko alaranjado</span></div><em>Sob consulta</em></li>
+              <li><div><b>Nigiri de atum com ovas negras</b><span>Serviço clássico do balcão em duas peças ou na sequência</span></div><em>Sob consulta</em></li>
+              <li><div><b>Enguia japonesa (unagi)</b><span>Grelhada com tarê da casa e gergelim tostado</span></div><em>Sob consulta</em></li>
+            </ul>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-hand" aria-labelledby="aba-hand" hidden>
+            <h3 class="painel__titulo">Handrolls &amp; Maki</h3>
+            <ul class="pratos">
+              <li><div><b>Handroll Ebi Furai</b><span>Clássico do Portinha servido diretamente da mão do sushiman</span></div><em>Sob consulta</em></li>
+              <li><div><b>Futomaki especial</b><span>Atum, salmão, peixe branco, ovas, picles japonês e molho picante</span></div><em>Sob consulta</em></li>
+              <li><div><b>Handroll de atum da casa</b><span>Alga crocante, shari aerado e corte fresco de atum</span></div><em>Sob consulta</em></li>
+              <li><div><b>Handroll de vieira</b><span>Finalizado na hora para preservar a crocância do nori</span></div><em>Sob consulta</em></li>
+            </ul>
+          </div>
+
+          <div class="painel" role="tabpanel" id="painel-quen" aria-labelledby="aba-quen" hidden>
+            <h3 class="painel__titulo">Quentes &amp; Bar</h3>
+            <ul class="pratos">
+              <li><div><b>Gyoza da casa</b><span>Massa fina dourada, molho cremoso da casa e cebolinha fresca</span></div><em>Sob consulta</em></li>
+              <li><div><b>Kushiyaki de vieira</b><span>Espetinho na brasa servido quente no balcão</span></div><em>Sob consulta</em></li>
+              <li><div><b>Spritz cítrico da casa</b><span>Harmonização leve para o almoço no balcão livre</span></div><em>Sob consulta</em></li>
+              <li><div><b>Seleção de sakês e cervejas</b><span>Rótulos escolhidos para acompanhar cada corte do menu</span></div><em>Sob consulta</em></li>
+            </ul>
+          </div>
+
+          <p class="nota-exemplo">Itens sujeitos à disponibilidade diária do mar e da estação. Informe alergias e restrições alimentares antes do serviço.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OMAKASÊ ============ -->
+  <section class="secao secao--fundo" id="omakase">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">02 — Omakasê</p>
+      <div class="cabeca">
+        <span class="tag"><i></i>Experiência no balcão</span>
+        <h2 class="titulo-l">Deixe com o <em>chef.</em></h2>
+        <p class="cabeca__texto">Omakasê significa “deixo com você”. Uma jornada de cortes e preparos sazonais servidos diretamente na sua frente por Maciel Paiva, para apenas 12 pessoas por turno.</p>
+      </div>
+
+      <div class="oma">
+        <figure class="oma__foto revela">
+          <img src="img/macarico-800.webp" srcset="img/macarico-800.webp 800w, img/macarico.webp 1600w" sizes="(max-width: 980px) 92vw, 33vw" width="1600" height="2398" loading="lazy" decoding="async" alt="Peça de sushi sendo flambada com maçarico sobre fundo escuro">
+          <figcaption class="tag"><i></i>Aburi · servido na hora</figcaption>
+        </figure>
+
+        <div class="oma__tempos revela">
+          <span class="mono">O ritmo da noite</span>
+          <ol class="tempos">
+            <li><b>01</b><span>Abertura com caldos e entradas frias da estação</span></li>
+            <li><b>02</b><span>Cortes de peixe fresco e sashimis curados na casa</span></li>
+            <li><b>03</b><span>Sequência de nigiris do mais delicado ao mais intenso</span></li>
+            <li><b>04</b><span>Handroll montado à mão, direto do chef para o balcão</span></li>
+            <li><b>05</b><span>Encerramento autoral com sobremesa e chá</span></li>
+          </ol>
+        </div>
+
+        <div class="oma__info revela">
+          <div class="oma__destaque">
+            <span class="mono">Exclusividade</span>
+            <strong>12 lugares</strong>
+            <p>Um balcão intimista no coração do Leblon, com atendimento próximo e ingredientes que variam conforme o mercado do dia.</p>
+          </div>
+          <ul class="oma__regras">
+            <li><i aria-hidden="true"></i><span><strong>Omakasê:</strong> com reserva antecipada em turnos dedicados.</span></li>
+            <li><i aria-hidden="true"></i><span><strong>Balcão livre:</strong> terça a sábado, das 12h às 17h.</span></li>
+            <li><i aria-hidden="true"></i><span>Avise restrições alimentares ou alergias com antecedência.</span></li>
+          </ul>
+          <div class="oma__acoes">
+            <a class="botao botao--shu botao--cheio" href="#reservas">Escolher lugar no balcão <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <a class="botao botao--vidro botao--cheio-centro" href="https://portinhaomakase.manus.space" target="_blank" rel="noopener noreferrer">Acessar sistema oficial</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SISTEMA DE RESERVAS ============ -->
+  <section class="secao" id="reservas">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">03 — Reservas</p>
+      <div class="cabeca cabeca--lado">
+        <div>
+          <span class="tag tag--ouro"><i></i>Sistema de reservas</span>
+          <h2 class="titulo-l">Reserve o seu <em>lugar.</em></h2>
+        </div>
+        <div class="badge-demo" role="note">
+          <span><strong>Modo demonstração local:</strong> sua seleção salva neste navegador e gera resumo pronto para envio no WhatsApp ou confirmação no portal oficial.</span>
+        </div>
+      </div>
+
+      <div class="reserva-grid">
+        <!-- Painel esquerdo: Experiência, Data, Turno e Mapa do Balcão -->
+        <div class="reserva-card revela">
+          <div class="reserva-sub">
+            <h3>1. Escolha o balcão e a data</h3>
+            <span class="mono" id="status-vagas">12 lugares no total</span>
+          </div>
+
+          <div class="experiencia-tabs" role="group" aria-label="Tipo de experiência">
+            <button type="button" class="exp-btn" data-exp="omakase" aria-pressed="true">
+              <strong>Omakasê · Jantar</strong>
+              <span>12 lugares · reserva antecipada</span>
+            </button>
+            <button type="button" class="exp-btn" data-exp="balcao" aria-pressed="false">
+              <strong>Balcão Livre · Almoço</strong>
+              <span>Ter a sáb · 12h às 17h</span>
+            </button>
+          </div>
+
+          <div class="reserva-controles">
+            <div class="campo">
+              <label for="res-data">Data desejada</label>
+              <input type="date" id="res-data" required>
+              <span class="campo__ajuda" id="res-data-ajuda">Atendimento de terça a sábado.</span>
+            </div>
+            <div class="campo">
+              <span class="campo__rotulo" id="rot-turno">Turno / Horário</span>
+              <div class="turnos" id="res-turnos" role="group" aria-labelledby="rot-turno"></div>
+              <span class="campo__ajuda" id="res-turno-ajuda">Selecione o horário de preferência.</span>
+            </div>
+          </div>
+
+          <div class="aviso-fechado" id="aviso-dia-fechado" hidden>
+            <strong>Atenção:</strong> o Portinha funciona de terça a sábado. Escolha uma data entre terça e sábado para concluir a reserva.
+          </div>
+
+          <div class="balcao-wrap">
+            <div class="balcao-chef">
+              <span aria-hidden="true">◆</span>
+              <span>Bancada do Chef Maciel (@macielchef)</span>
+              <span aria-hidden="true">◆</span>
+            </div>
+            <div class="balcao-tabua" aria-hidden="true"></div>
+            <div class="balcao-assentos" id="mapa-assentos" role="group" aria-label="Seleção dos 12 assentos no balcão"></div>
+            <div class="balcao-legenda">
+              <div class="legenda-itens">
+                <span class="legenda-item"><i></i>Disponível</span>
+                <span class="legenda-item legenda-item--sel"><i></i>Selecionado</span>
+                <span class="legenda-item legenda-item--occ"><i></i>Ocupado (demo)</span>
+              </div>
+              <button type="button" class="botao botao--sutil" id="btn-limpar-assentos">Limpar seleção</button>
+            </div>
+          </div>
+
+          <div class="minhas-reservas" id="minhas-reservas-box" hidden>
+            <div class="reserva-sub">
+              <span class="mono">Suas reservas salvas neste dispositivo</span>
+              <span class="mono" id="qtd-minhas-reservas">0</span>
+            </div>
+            <div class="minhas-reservas__lista" id="minhas-reservas-lista"></div>
+          </div>
+        </div>
+
+        <!-- Painel direito: Formulário seguro -->
+        <div class="reserva-card reserva-card--form revela">
+          <div class="reserva-sub">
+            <h3>2. Seus dados</h3>
+            <span class="mono">Protegido · LGPD</span>
+          </div>
+
+          <form class="form-reserva" id="form-reserva" novalidate autocomplete="on">
+            <div class="resumo-selecao" aria-live="polite">
+              <strong id="resumo-titulo">Omakasê · selecione data e assentos</strong>
+              <span id="resumo-detalhe">Clique em um ou mais lugares no mapa do balcão ao lado (até 6 por reserva online).</span>
+            </div>
+
+            <!-- Campo honeypot invisível para bloquear bots -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website-check">Não preencha este campo</label>
+              <input type="text" id="website-check" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="campo">
+              <label for="res-nome">Nome completo *</label>
+              <input type="text" id="res-nome" name="nome" maxlength="80" placeholder="Ex.: Ana Clara Souza" autocomplete="name" required>
+              <span class="campo__erro" id="erro-nome"></span>
+            </div>
+
+            <div class="form-duplo">
+              <div class="campo">
+                <label for="res-telefone">WhatsApp / Telefone *</label>
+                <input type="tel" id="res-telefone" name="telefone" maxlength="20" placeholder="(21) 99999-9999" autocomplete="tel" required>
+                <span class="campo__erro" id="erro-telefone"></span>
+              </div>
+              <div class="campo">
+                <label for="res-email">E-mail (opcional)</label>
+                <input type="email" id="res-email" name="email" maxlength="100" placeholder="voce@email.com" autocomplete="email">
+                <span class="campo__erro" id="erro-email"></span>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="res-ocasiao">Ocasião</label>
+              <select id="res-ocasiao" name="ocasiao">
+                <option value="Experiência gastronômica">Experiência gastronômica</option>
+                <option value="Jantar a dois">Jantar a dois</option>
+                <option value="Aniversário">Aniversário</option>
+                <option value="Comemoração especial">Comemoração especial</option>
+                <option value="Almoço no balcão">Almoço no balcão</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="res-restricoes">Restrições alimentares ou alergias</label>
+              <textarea id="res-restricoes" name="restricoes" maxlength="260" placeholder="Ex.: alergia a frutos do mar, não consome pimenta, gestante..."></textarea>
+            </div>
+
+            <label class="check-lgpd">
+              <input type="checkbox" id="res-lgpd" required>
+              <span>Concordo com o uso destes dados apenas para organização desta solicitação de reserva, conforme a <button type="button" data-open-modal="modal-privacidade">Política de Privacidade (LGPD)</button>.</span>
+            </label>
+            <span class="campo__erro" id="erro-lgpd"></span>
+
+            <div class="reserva-feedback" id="reserva-feedback" role="alert" hidden></div>
+
+            <button type="submit" class="botao botao--shu botao--cheio" id="btn-enviar-reserva">
+              <span>Gerar pré-reserva</span>
+              <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+            </button>
+
+            <a class="botao botao--vidro botao--cheio-centro" href="https://portinhaomakase.manus.space" target="_blank" rel="noopener noreferrer">Confirmar no portal oficial (Manus)</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ O CHEF & A CASA ============ -->
+  <section class="secao secao--fundo" id="chef">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">04 — O Chef</p>
+      <div class="casa">
+        <div class="chef-mosaico revela">
+          <button type="button" class="chef-card" data-lightbox="img/portinha/chef-maciel-hangiri.jpg" data-caption="Chef Maciel Paiva preparando o shari no hangiri no Portinha">
+            <img src="img/portinha/chef-maciel-hangiri.jpg" width="311" height="390" loading="lazy" decoding="async" alt="Chef Maciel Paiva preparando arroz no hangiri sob neon vermelho">
+            <span>O shari</span>
+          </button>
+          <button type="button" class="chef-card" data-lightbox="img/portinha/chef-maciel-atum-neon.jpg" data-caption="Chef Maciel filetando atum fresco em frente ao neon Leblon · Japão · Paraná">
+            <img src="img/portinha/chef-maciel-atum-neon.jpg" width="307" height="395" loading="lazy" decoding="async" alt="Chef Maciel Paiva abrindo atum fresco no balcão do Portinha">
+            <span>Peixe inteiro</span>
+          </button>
+          <button type="button" class="chef-card" data-lightbox="img/portinha/chef-corte-atum.jpg" data-caption="Precisão no corte do atum na bancada do Portinha">
+            <img src="img/portinha/chef-corte-atum.jpg" width="310" height="388" loading="lazy" decoding="async" alt="Mãos do chef cortando uma peça grande de atum fresco">
+            <span>Corte preciso</span>
+          </button>
+          <button type="button" class="chef-card" data-lightbox="img/portinha/chef-maciel-sorrindo.jpg" data-caption="Chef Maciel Paiva (@macielchef) com avental Portinha">
+            <img src="img/portinha/chef-maciel-sorrindo.jpg" width="300" height="402" loading="lazy" decoding="async" alt="Chef Maciel Paiva sorrindo com o avental do Portinha">
+            <span>@macielchef</span>
+          </button>
+        </div>
+
+        <div class="casa__texto">
+          <span class="tag"><i></i>A casa e o chef</span>
+          <blockquote class="casa__citacao revela">“Um balcão pequeno para que cada <em>peça</em> chegue no segundo certo.”</blockquote>
+          <p class="casa__assina"><b>Chef Maciel Paiva</b> · <a href="https://www.instagram.com/macielchef/" target="_blank" rel="noopener noreferrer">@macielchef</a> · Portinha Leblon</p>
+          <p>Sob a luz vermelha da Rua Juquiá, no Leblon, o Portinha nasceu com a proposta de resgatar a intimidade dos balcões japoneses: sem pressa, perto do corte, conversando diretamente com quem prepara cada prato.</p>
+          <p>Do arroz temperado no hangiri ao despiece do atum fresco na bancada, cada turno combina técnica japonesa, ingredientes sazonais e a hospitalidade descontraída do Rio.</p>
+          <div class="casa__links">
+            <a class="botao botao--shu" href="https://www.instagram.com/macielchef/" target="_blank" rel="noopener noreferrer">Seguir @macielchef <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <a class="botao botao--vidro" href="https://api.whatsapp.com/send/?phone=5521999656524&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+          </div>
+          <ul class="numeros">
+            <li><strong><span class="conta" data-ate="12">0</span></strong><span>lugares no balcão</span></li>
+            <li><strong><span class="conta" data-ate="5">0</span></strong><span>dias de balcão livre</span></li>
+            <li><strong><span class="conta" data-ate="100">0</span>%</strong><span>serviço artesanal</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section class="secao" id="galeria">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">05 — Galeria</p>
+      <div class="cabeca cabeca--lado">
+        <div>
+          <span class="tag"><i></i>Portinha em fotos</span>
+          <h2 class="titulo-l">Sabores do <em>balcão</em></h2>
+        </div>
+        <p class="cabeca__texto">Clique em qualquer registro para ampliar. Fotos reais do Portinha combinadas com cliques de ambientação do sushi bar.</p>
+      </div>
+
+      <div class="galeria-destaques">
+        <figure class="galeria-hero revela">
+          <img src="img/mesa-800.webp" srcset="img/mesa-800.webp 800w, img/mesa.webp 1600w" sizes="(max-width: 720px) 92vw, 48vw" width="1600" height="899" loading="lazy" decoding="async" alt="Mesa de sushi bar com seleção de cortes e cerâmicas">
+          <figcaption>Ambiente · Sushi bar</figcaption>
+        </figure>
+        <figure class="galeria-hero revela">
+          <img src="img/barca-800.webp" srcset="img/barca-800.webp 800w, img/barca.webp 1600w" sizes="(max-width: 720px) 92vw, 48vw" width="1600" height="1280" loading="lazy" decoding="async" alt="Seleção de nigiris e makis em tábua de madeira">
+          <figcaption>Seleção de cortes</figcaption>
+        </figure>
+      </div>
+
+      <div class="galeria-portinha">
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/nigiri-guardanapo-portinha.jpg" data-caption="Sequência de nigiris com guardanapo oficial Portinha">
+          <img src="img/portinha/nigiri-guardanapo-portinha.jpg" width="288" height="414" loading="lazy" decoding="async" alt="Prato longo de nigiris ao lado do guardanapo Portinha">
+          <span>Sequência no balcão</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/combinado-sashimi-nigiri.jpg" data-caption="Seleção de sashimis e nigiris nobres do Portinha">
+          <img src="img/portinha/combinado-sashimi-nigiri.jpg" width="305" height="385" loading="lazy" decoding="async" alt="Combinado variado de sashimi e nigiri com ovas e enguia">
+          <span>Sashimi &amp; Nigiri</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/futomaki-hashi.jpg" data-caption="Futomaki especial servido com atum, salmão, peixe branco e ovas">
+          <img src="img/portinha/futomaki-hashi.jpg" width="305" height="354" loading="lazy" decoding="async" alt="Futomaki especial segurado com hashi">
+          <span>Futomaki especial</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/nigiri-flor-sal.jpg" data-caption="Nigiri de atum com flor de sal servido na frente do bar">
+          <img src="img/portinha/nigiri-flor-sal.jpg" width="305" height="411" loading="lazy" decoding="async" alt="Nigiri de atum com flor de sal em primeiro plano">
+          <span>Atum &amp; flor de sal</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/nigiri-hashi-verde.jpg" data-caption="Nigiri artesanal finalizado com cebolinha e gengibre">
+          <img src="img/portinha/nigiri-hashi-verde.jpg" width="305" height="415" loading="lazy" decoding="async" alt="Hashi levantando peça de nigiri fresco">
+          <span>Finalização fresca</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/trio-nigiri-spritz.jpg" data-caption="Trio de nigiris acompanhado de drink cítrico">
+          <img src="img/portinha/trio-nigiri-spritz.jpg" width="311" height="389" loading="lazy" decoding="async" alt="Trio de nigiris ao lado de taça de spritz">
+          <span>Nigiris &amp; bar</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/vieira-espetinho.jpg" data-caption="Espetinho de vieira servido no almoço do balcão">
+          <img src="img/portinha/vieira-espetinho.jpg" width="313" height="369" loading="lazy" decoding="async" alt="Dois espetinhos de vieira sobre prato retangular">
+          <span>Vieira no balcão</span>
+        </button>
+        <button type="button" class="foto-card revela" data-lightbox="img/portinha/gyoza-casa.jpg" data-caption="Gyoza crocante com molho da casa e cebolinha">
+          <img src="img/portinha/gyoza-casa.jpg" width="313" height="367" loading="lazy" decoding="async" alt="Gyoza dourado com molho cremoso e cebolinha">
+          <span>Gyoza da casa</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENDEREÇO ============ -->
+  <section class="secao secao--fundo" id="visite">
+    <div class="wrap com-indice">
+      <p class="indice" aria-hidden="true">06 — Endereço</p>
+      <div class="visite">
+        <div class="visite__texto">
+          <span class="tag"><i></i>Visite o Portinha</span>
+          <h2 class="titulo-l">Rua Juquiá, 61.<br>No coração do <em>Leblon.</em></h2>
+          <dl class="dados">
+            <div><dt class="mono">Endereço</dt><dd>Rua Juquiá, 61 · Leblon, Rio de Janeiro · RJ</dd></div>
+            <div><dt class="mono">Reservas</dt><dd><a href="https://portinhaomakase.manus.space" target="_blank" rel="noopener noreferrer">portinhaomakase.manus.space</a></dd></div>
+            <div><dt class="mono">WhatsApp</dt><dd><a href="https://api.whatsapp.com/send/?phone=5521999656524&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">+55 (21) 99965-6524</a></dd></div>
+            <div><dt class="mono">Chef / IG</dt><dd><a href="https://www.instagram.com/macielchef/" target="_blank" rel="noopener noreferrer">@macielchef</a></dd></div>
+          </dl>
+          <div class="hero__acoes">
+            <a class="botao botao--shu" href="https://api.whatsapp.com/send/?phone=5521999656524&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Falar no WhatsApp <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <a class="botao botao--vidro" href="https://maps.google.com/?q=Rua+Juquia+61+Leblon+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+          </div>
+        </div>
+
+        <div class="horario revela">
+          <div class="horario__topo">
+            <span class="mono">Funcionamento</span>
+            <span class="tag tag--viva" id="agora"><i></i>Verificando horário</span>
+          </div>
+          <ul class="horario__lista">
+            <li data-dia="balcao"><span>Balcão livre · Terça a sábado</span><b>12h às 17h</b></li>
+            <li data-dia="omakase"><span>Omakasê · 12 lugares</span><b>Com reserva antecipada</b></li>
+            <li data-dia="dom"><span>Domingo</span><b>Fechado</b></li>
+            <li data-dia="seg"><span>Segunda</span><b>Fechado</b></li>
+          </ul>
+          <div class="horario__mapa" aria-hidden="true">
+            <span class="horario__pino"></span>
+            <span class="horario__mapa-label">Rua Juquiá, 61 · Leblon, RJ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__grade">
+    <div>
+      <a class="marca" href="#inicio" aria-label="Portinha, voltar ao início">
+        <span class="marca__arco" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M5 20V12a7 7 0 0 1 14 0v8"/>
+          </svg>
+        </span>
+        <span class="marca__texto">
+          <span class="marca__nome">Portinha</span>
+          <span class="marca__sub">Sushi Bar · Omakasê</span>
+        </span>
+      </a>
+      <p class="rodape__frase">Omakasê pelo @macielchef · 12 lugares no balcão.<br>Rua Juquiá, 61 · Leblon, Rio de Janeiro · RJ</p>
+    </div>
+    <nav class="rodape__links" aria-label="Links do rodapé">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#omakase">Omakasê</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#chef">O Chef</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#visite">Endereço</a>
+    </nav>
+    <a class="botao botao--shu" href="https://portinhaomakase.manus.space" target="_blank" rel="noopener noreferrer">Reservar <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </div>
+  <div class="wrap rodape__base">
+    <span>© <span id="ano">2026</span> Portinha Sushi Bar &amp; Omakasê. Todos os direitos reservados.</span>
+    <div class="rodape__legal">
+      <button type="button" data-open-modal="modal-cookies">Gerenciar cookies</button>
+      <button type="button" data-open-modal="modal-privacidade">Política de Privacidade (LGPD)</button>
+      <button type="button" data-open-modal="modal-termos">Termos de Reserva</button>
+    </div>
+  </div>
+  <p class="rodape__marca" aria-hidden="true">PORTINHA<span>.</span></p>
+</footer>
+
+<a class="zap-flutuante" href="https://api.whatsapp.com/send/?phone=5521999656524&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Falar com o Portinha no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.4Z"/></svg>
+</a>
+
+<!-- ============ BANNER DE COOKIES (LGPD) ============ -->
+<aside class="cookie-banner" id="cookie-banner" aria-label="Preferências de cookies e privacidade" hidden>
+  <div class="cookie-banner__info">
+    <strong>Cookies &amp; LGPD</strong>
+    <p>Usamos apenas armazenamento essencial para o site e pré-reserva local. Opcionais exigem consentimento. <button type="button" data-open-modal="modal-privacidade">Privacidade</button>.</p>
+  </div>
+  <div class="cookie-banner__acoes">
+    <button type="button" class="botao botao--sutil" id="cookie-essenciais">Essenciais</button>
+    <button type="button" class="botao botao--vidro" data-open-modal="modal-cookies">Personalizar</button>
+    <button type="button" class="botao botao--shu" id="cookie-aceitar">Aceitar todos</button>
+  </div>
+</aside>
+
+<!-- ============ MODAL: PREFERÊNCIAS DE COOKIES ============ -->
+<div class="modal-backdrop" id="modal-cookies" role="dialog" aria-modal="true" aria-labelledby="titulo-cookies" hidden>
+  <div class="modal">
+    <div class="modal__topo">
+      <div>
+        <span class="mono">LGPD · Lei nº 13.709/2018</span>
+        <h3 id="titulo-cookies">Preferências de cookies</h3>
+      </div>
+      <button type="button" class="modal__fechar" data-close-modal aria-label="Fechar janela">×</button>
+    </div>
+    <div class="modal__corpo">
+      <p>Você controla quais categorias de cookies e armazenamento local deseja permitir neste navegador. Suas escolhas podem ser alteradas a qualquer momento pelo rodapé.</p>
+      <div class="cookie-opt">
+        <div>
+          <strong>Essenciais e segurança</strong>
+          <span>Necessários para o site funcionar, salvar sua escolha de cookies e manter reservas locais. Sempre ativos.</span>
+        </div>
+        <label class="switch" aria-label="Cookies essenciais sempre ativos">
+          <input type="checkbox" checked disabled>
+          <i></i>
+        </label>
+      </div>
+      <div class="cookie-opt">
+        <div>
+          <strong>Preferências de navegação</strong>
+          <span>Memorizam sua última experiência selecionada (Omakasê ou Balcão livre) e rascunho de turno.</span>
+        </div>
+        <label class="switch" aria-label="Ativar cookies de preferências">
+          <input type="checkbox" id="opt-preferencias">
+          <i></i>
+        </label>
+      </div>
+      <div class="cookie-opt">
+        <div>
+          <strong>Estatísticas anônimas</strong>
+          <span>Desativadas por padrão. Usadas somente se futuramente houver métrica de audiência integrada.</span>
+        </div>
+        <label class="switch" aria-label="Ativar cookies de estatísticas">
+          <input type="checkbox" id="opt-estatisticas">
+          <i></i>
+        </label>
+      </div>
+    </div>
+    <div class="modal__acoes">
+      <button type="button" class="botao botao--sutil" id="cookie-modal-essenciais">Rejeitar opcionais</button>
+      <button type="button" class="botao botao--shu" id="cookie-salvar">Salvar preferências</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: POLÍTICA DE PRIVACIDADE ============ -->
+<div class="modal-backdrop" id="modal-privacidade" role="dialog" aria-modal="true" aria-labelledby="titulo-privacidade" hidden>
+  <div class="modal">
+    <div class="modal__topo">
+      <div>
+        <span class="mono">Transparência e segurança</span>
+        <h3 id="titulo-privacidade">Política de Privacidade (LGPD)</h3>
+      </div>
+      <button type="button" class="modal__fechar" data-close-modal aria-label="Fechar janela">×</button>
+    </div>
+    <div class="modal__corpo">
+      <p>O <strong>Portinha Sushi Bar &amp; Omakasê</strong> respeita sua privacidade e trata dados pessoais em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+      <h4>1. Dados coletados nesta página</h4>
+      <p>Nesta versão estática do site, os dados informados no formulário de pré-reserva (nome, telefone, e-mail opcional, ocasião e restrições alimentares) são armazenados <strong>exclusivamente no seu próprio navegador</strong> (<code>localStorage</code>) e só são compartilhados se você clicar para enviar o resumo pelo WhatsApp ou acessar o portal oficial de reservas.</p>
+      <h4>2. Finalidade e base legal</h4>
+      <p>Os dados destinam-se exclusivamente ao atendimento da solicitação de reserva, consideração de alergias/restrições alimentares e comunicação com o restaurante (execução de procedimentos preliminares e consentimento do titular).</p>
+      <h4>3. Segurança aplicada</h4>
+      <p>O site adota Política de Segurança de Conteúdo (CSP), sanitização de entradas contra XSS, proteção anti-spam (honeypot e limitação de envios), cookies com atributo <code>SameSite=Lax</code> (e <code>Secure</code> em HTTPS) e links externos protegidos com <code>rel="noopener noreferrer"</code>. Não coletamos dados de cartão de crédito ou CPF neste site.</p>
+      <h4>4. Links externos</h4>
+      <p>Ao acessar WhatsApp, Instagram ou o portal de reservas externo, aplicam-se as políticas de privacidade das respectivas plataformas.</p>
+      <h4>5. Seus direitos</h4>
+      <p>Você pode consultar, corrigir ou excluir seus dados locais diretamente em “Minhas reservas” ou revogar o consentimento em “Gerenciar cookies”. Para solicitações ao restaurante, entre em contato pelo WhatsApp oficial: +55 (21) 99965-6524.</p>
+    </div>
+    <div class="modal__acoes">
+      <button type="button" class="botao botao--sutil" id="btn-limpar-dados-locais">Apagar todos os meus dados locais</button>
+      <button type="button" class="botao botao--shu" data-close-modal>Entendi</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: TERMOS DE RESERVA ============ -->
+<div class="modal-backdrop" id="modal-termos" role="dialog" aria-modal="true" aria-labelledby="titulo-termos" hidden>
+  <div class="modal">
+    <div class="modal__topo">
+      <div>
+        <span class="mono">Orientações do balcão</span>
+        <h3 id="titulo-termos">Termos de Reserva</h3>
+      </div>
+      <button type="button" class="modal__fechar" data-close-modal aria-label="Fechar janela">×</button>
+    </div>
+    <div class="modal__corpo">
+      <p>O balcão do Portinha conta com apenas <strong>12 lugares</strong>, planejados para oferecer uma experiência próxima e pontual.</p>
+      <h4>Confirmação definitiva</h4>
+      <p>As pré-reservas feitas neste site em modo demonstração ficam salvas apenas no seu dispositivo. A confirmação oficial da vaga ocorre pelo portal oficial (<code>portinhaomakase.manus.space</code>) ou diretamente pelo WhatsApp do restaurante.</p>
+      <h4>Restrições alimentares</h4>
+      <p>Por se tratar de menu degustação com peixes e frutos do mar frescos, informe alergias ou restrições alimentares no momento da reserva.</p>
+      <h4>Pontualidade e alterações</h4>
+      <p>Para alterar horários, reduzir ou cancelar lugares, avise a equipe com antecedência pelo WhatsApp.</p>
+    </div>
+    <div class="modal__acoes">
+      <button type="button" class="botao botao--shu" data-close-modal>Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: CONFIRMAÇÃO DA PRÉ-RESERVA ============ -->
+<div class="modal-backdrop" id="modal-confirmacao" role="dialog" aria-modal="true" aria-labelledby="titulo-confirmacao" hidden>
+  <div class="modal">
+    <div class="modal__topo">
+      <div>
+        <span class="mono">Pré-reserva registrada localmente</span>
+        <h3 id="titulo-confirmacao">Seu resumo está pronto</h3>
+      </div>
+      <button type="button" class="modal__fechar" data-close-modal aria-label="Fechar janela">×</button>
+    </div>
+    <div class="comprovante" id="comprovante-detalhes"></div>
+    <div class="modal__corpo">
+      <p>Para confirmar definitivamente seu lugar no balcão do Portinha, envie este resumo no WhatsApp ou finalize no portal oficial.</p>
+    </div>
+    <div class="modal__acoes">
+      <button type="button" class="botao botao--sutil" id="btn-copiar-codigo">Copiar código</button>
+      <button type="button" class="botao botao--vidro" id="btn-baixar-ics">Salvar na agenda (.ics)</button>
+      <a class="botao botao--shu" id="btn-confirmar-zap" href="#" target="_blank" rel="noopener noreferrer">Enviar no WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MODAL: LIGHTBOX DE FOTOS ============ -->
+<div class="modal-backdrop" id="modal-lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da foto" hidden>
+  <figure class="modal modal--lightbox">
+    <button type="button" class="modal__fechar" data-close-modal aria-label="Fechar foto">×</button>
+    <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+    <figcaption id="lightbox-caption"></figcaption>
+  </figure>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
